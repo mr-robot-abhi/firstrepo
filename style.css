@@ -1,0 +1,65 @@
+:root {
+    --primary: #5b4bf5;
+    --dark: #1c1c28;
+    --light: #f6f6fb;
+  }
+   
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+   
+  body { background: var(--light); color: var(--dark); }
+   
+  .navbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 40px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    position: sticky; top: 0; z-index: 10;
+  }
+  .logo { font-size: 22px; font-weight: 700; }
+  .logo span { color: var(--primary); }
+  .nav-links { list-style: none; display: flex; gap: 28px; }
+  .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; padding-bottom: 4px; border-bottom: 2px solid transparent; transition: 0.25s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--primary); border-color: var(--primary); }
+  .menu-toggle { display: none; font-size: 24px; background: none; border: none; cursor: pointer; }
+   
+  .hero {
+    text-align: center; padding: 100px 20px 80px;
+    background: linear-gradient(135deg, #5b4bf5 0%, #8e7bff 100%); color: #fff;
+  }
+  .hero h1 { font-size: 44px; margin-bottom: 14px; }
+  .hero p { font-size: 18px; opacity: 0.9; margin-bottom: 28px; }
+  .cta-btn {
+    background: #fff; color: var(--primary); border: none; padding: 14px 32px;
+    font-size: 16px; border-radius: 30px; cursor: pointer; font-weight: 600;
+    transition: transform 0.2s;
+  }
+  .cta-btn:hover { transform: translateY(-3px); }
+   
+  .features { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; padding: 60px 40px; }
+  .card {
+    background: #fff; padding: 30px; border-radius: 14px; width: 260px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06); text-align: center; transition: 0.3s;
+  }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0,0,0,0.1); }
+  .card h3 { color: var(--primary); margin-bottom: 10px; }
+   
+  .content-page { max-width: 700px; margin: 60px auto; padding: 0 20px; }
+  .content-page h1 { color: var(--primary); margin-bottom: 20px; }
+  .content-page p { margin-bottom: 14px; line-height: 1.6; }
+   
+  #contactForm { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+  #contactForm input, #contactForm textarea {
+    padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 15px;
+  }
+  #contactForm button {
+    background: var(--primary); color: #fff; border: none; padding: 12px; border-radius: 8px;
+    cursor: pointer; font-weight: 600;
+  }
+  #formStatus { margin-top: 10px; color: green; font-weight: 500; }
+   
+  footer { text-align: center; padding: 24px; background: var(--dark); color: #fff; margin-top: 40px; }
+   
+  @media (max-width: 700px) {
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; right: 0; background: #fff; width: 200px; padding: 16px; }
+    .nav-links.show { display: flex; }
+    .menu-toggle { display: block; }
+  }
+      
